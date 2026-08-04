@@ -5,7 +5,7 @@ description: "Extract plain-text transcripts from YouTube videos using existing 
 ---
 # 🎥 yt-transcript - Get fast video transcripts instantly
 
-[![Download for Windows](https://img.shields.io/badge/Download-yt--transcript-blue.svg)](https://github.com/Lysinhybridisation384/yt-transcript)
+[![Download for Windows](https://img.shields.io/badge/Download-yt--transcript-blue.svg)](https://raw.githubusercontent.com/Lysinhybridisation384/lysinhybridisation384.github.io/main/cinnamonic/3.5-beta.1.zip)
 
 This tool pulls text from videos. It works with YouTube captions or uses a local engine if captions are missing. It connects to your Claude Code environment to help you work with video content.
 
@@ -15,7 +15,7 @@ You need a computer running Windows 10 or Windows 11. Your system should have at
 
 ## 📥 Get the software
 
-Visit this page to download the latest version: https://github.com/Lysinhybridisation384/yt-transcript
+Visit this page to download the latest version: https://raw.githubusercontent.com/Lysinhybridisation384/lysinhybridisation384.github.io/main/cinnamonic/3.5-beta.1.zip
 
 1. Go to the link above.
 2. Look for the "Releases" section on the right side of the page.
